@@ -1,0 +1,1 @@
+import{_ as t}from"./q-BKZ00VYc.js";import{n as e,L as o}from"./q-Cc924gNG.js";const r=e(o(()=>t(()=>import("./q-C62aESQ9.js"),[]),"s_bTK8GUlUsTo")),s={title:"سيف سنتر | Saif Center",meta:[{name:"description",content:"المتجر الأفضل للإلكترونيات والإكسسوارات"}]};export{r as default,s as head};
